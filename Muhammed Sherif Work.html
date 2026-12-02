@@ -1,0 +1,218 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Muhammed Sherif Work</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: black-and-gold editorial column (TCS palette). Big name, then two case studies with screen previews, skills, contact.
+   Single deliberate dark look, so every color is set explicitly. */
+:root{
+  --bg:#0B0B0B;
+  --panel:#151515;
+  --line:#2A2A26;
+  --gold:#D4AF37;
+  --gold-soft:#F4E8C1;
+  --fg:#F2EFE7;
+  --muted:#A19D90;
+  --display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:24px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.mark{font:800 15px/1 var(--display);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.top nav{display:flex;gap:24px;font-size:14px}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--gold-soft)}
+
+.hero{padding-block:clamp(48px,9vw,112px) clamp(48px,7vw,88px)}
+.eyebrow{font:500 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font:800 clamp(46px,10.5vw,132px)/.92 var(--display);letter-spacing:-.035em;margin:24px 0 0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{max-width:56ch;font-size:clamp(17px,2vw,20px);color:var(--muted);margin:28px 0 0}
+.lede strong{color:var(--gold-soft);font-weight:500}
+.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;padding:13px 24px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid var(--gold);color:var(--gold)}
+.btn.fill{background:var(--gold);color:#0B0B0B}
+.btn:hover{background:var(--gold-soft);border-color:var(--gold-soft);color:#0B0B0B}
+
+section{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
+.label{font:500 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 40px}
+h2{font:800 clamp(30px,4.2vw,48px)/1.02 var(--display);letter-spacing:-.025em;margin:0;color:var(--fg);text-wrap:balance}
+
+.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.project + .project{margin-top:clamp(64px,9vw,112px)}
+.facts{min-width:0}
+.kind{font:500 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.facts p{color:var(--muted);margin:16px 0 0;max-width:50ch}
+.facts p strong{color:var(--gold-soft);font-weight:500}
+.spec{margin:26px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.spec li{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.spec span{font-size:12px;line-height:1.9;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tag{font-size:12px;line-height:1;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold-soft)}
+
+.shot{min-width:0}
+.cap{font-size:12px;color:var(--muted);margin:12px 2px 0}
+.frame{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+
+/* TCS preview */
+.tcs{background:#080808;color:#fff;direction:ltr}
+.tcs-nav{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid rgba(212,175,55,.3)}
+.tcs-nav b{color:#D4AF37;letter-spacing:.2em;font:700 16px/1 Arial,sans-serif}
+.tcs-nav span{font-size:11px;color:#D4AF37;border:1px solid #D4AF37;border-radius:5px;padding:4px 9px}
+.tcs-hero{padding:34px 16px;text-align:center;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.8)),linear-gradient(135deg,#3a2a14,#0d0b08)}
+.tcs-hero h4{margin:0;color:#D4AF37;font:700 28px/1.1 Arial,sans-serif}
+.tcs-hero p{margin:8px 0 14px;font-size:12px;color:#F4E8C1}
+.tcs-hero u{text-decoration:none;display:inline-block;background:#D4AF37;color:#000;font-size:11px;font-weight:700;padding:6px 14px;border-radius:20px}
+.tcs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px}
+.tcs-card{background:#151515;border:1px solid rgba(212,175,55,.25);border-radius:9px;padding:10px;position:relative}
+.tcs-card .img{height:56px;border-radius:6px;background:linear-gradient(135deg,#5a4020,#2a1d0e);margin-bottom:8px}
+.tcs-card h5{margin:0;color:#D4AF37;font:700 11px/1.2 Arial,sans-serif}
+.tcs-card s{color:#777;font-size:9px;margin-left:4px}
+.tcs-card .p{font:700 11px/1.3 Arial,sans-serif;margin:5px 0 7px}
+.tcs-card .a{background:#D4AF37;color:#000;text-align:center;font:700 9px/1 Arial,sans-serif;padding:6px;border-radius:4px}
+.tcs-card em{position:absolute;top:14px;right:14px;background:#D4AF37;color:#000;font:700 8px/1 Arial,sans-serif;padding:3px 6px;border-radius:10px;font-style:normal}
+
+/* Kids Care screens */
+.kcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.scr{background:#FAF7F5;color:#2A1B1D;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:150px}
+.scr small{font:600 10px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#D7263D}
+.scr b{font:800 15px/1.1 var(--display)}
+.bar{height:7px;border-radius:4px;background:#E7DCD9}
+.bar.s{width:60%}
+.bar.r{background:#D7263D;width:45%}
+.chip{display:inline-block;align-self:flex-start;background:#FCE9EB;color:#B01C2E;font:600 9px/1 var(--body);padding:5px 8px;border-radius:999px}
+.row{display:flex;gap:6px}
+.sq{flex:1;height:26px;border-radius:6px;background:#fff;border:1px solid #EADFDC}
+.sq.on{background:#D7263D;border-color:#D7263D}
+.map{height:54px;border-radius:8px;background:#F0E7E4;position:relative}
+.map::after{content:"";position:absolute;right:22%;top:20%;width:12px;height:12px;border-radius:50% 50% 50% 0;background:#D7263D;transform:rotate(-45deg)}
+.scr.wide{grid-column:span 2}
+
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.skill{padding:28px 24px 28px 0;border-bottom:1px solid var(--line)}
+.skill h3{font:800 20px/1.2 var(--display);margin:0 0 8px;color:var(--gold-soft)}
+.skill p{margin:0;color:var(--muted);font-size:15px}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.links li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;flex-wrap:wrap}
+.links span{font-size:12px;line-height:1.9;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.links em{font-style:normal;color:var(--muted)}
+footer{padding-block:28px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:820px){
+  .project,.contact,.skills{grid-template-columns:minmax(0,1fr)}
+  .skill{padding-right:0}
+}
+@media (max-width:460px){
+  .spec li{grid-template-columns:1fr;gap:0}
+  .tcs-grid .tcs-card:nth-child(3){display:none}
+  .tcs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scr.wide{grid-column:span 2}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .2s ease,color .2s ease}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#top">M. Sherif</a>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="eyebrow">Cairo, Egypt &nbsp;/&nbsp; UI/UX and front-end</div>
+    <h1>Muhammed<br><em>Sherif</em></h1>
+    <p class="lede"><strong>I design interfaces and build them.</strong> Two projects below: a bilingual coffee store and a childcare booking platform with its customer site, admin dashboard and driver app.</p>
+    <div class="cta"><a class="btn fill" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+
+  <section id="work">
+    <p class="label">Selected work</p>
+
+    <article class="project">
+      <div class="facts">
+        <p class="kind">Storefront</p>
+        <h2>TCS Premium Coffee</h2>
+        <p>A single-page coffee store with a <strong>live cart, a limited-offer highlight and a full Arabic and English switch</strong>. The page flips between right-to-left and left-to-right, and cards, cart and notifications switch with it.</p>
+        <ul class="spec">
+          <li><span>Role</span>Design and front-end development</li>
+          <li><span>Stack</span>HTML, CSS and vanilla JavaScript</li>
+          <li><span>Language</span>Arabic (RTL) and English (LTR)</li>
+          <li><span>Look</span>Black and gold</li>
+        </ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">RTL</span><span class="tag">Responsive</span><span class="tag">Cart UI</span></div>
+      </div>
+      <div class="shot">
+        <div class="frame" role="img" aria-label="Recreated preview of the TCS storefront in black and gold">
+          <div class="tcs">
+            <div class="tcs-nav"><b>TCS</b><span>EN</span></div>
+            <div class="tcs-hero"><h4>Premium Arabic Coffee</h4><p>Authentic taste in every cup</p><u>Explore Products</u></div>
+            <div class="tcs-grid">
+              <div class="tcs-card"><div class="img"></div><h5>Special Coffee</h5><div class="p">700 EGP</div><div class="a">Add to Cart</div></div>
+              <div class="tcs-card"><em>Sale</em><div class="img"></div><h5>Arabic Coffee</h5><div class="p">650 EGP <s>950</s></div><div class="a">Add to Cart</div></div>
+              <div class="tcs-card"><div class="img"></div><h5>Espresso Beans</h5><div class="p">950 EGP</div><div class="a">Add to Cart</div></div>
+            </div>
+          </div>
+        </div>
+        <p class="cap">Interface preview, recreated to show layout and palette.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="facts">
+        <p class="kind">Graduation project, redesigned</p>
+        <h2>Kids Care</h2>
+        <p>A <strong>booking and care management platform</strong>. The redesign covers five screens that follow one order from booking to arrival: the customer home page, booking with map and payment, live tracking, an admin dashboard and a driver app.</p>
+        <ul class="spec">
+          <li><span>Role</span>UI/UX design, front-end development</li>
+          <li><span>Front end</span>React.js with TypeScript</li>
+          <li><span>Back end</span>Flask with MySQL</li>
+          <li><span>Look</span>Off-white and red</li>
+        </ul>
+        <div class="tags"><span class="tag">React.js</span><span class="tag">TypeScript</span><span class="tag">Flask</span><span class="tag">Maps</span><span class="tag">Dashboard UI</span></div>
+      </div>
+      <div class="shot">
+        <div class="kcs" role="img" aria-label="Recreated previews of the five Kids Care screens">
+          <div class="scr wide"><small>Home</small><b>Care for your child, booked in minutes.</b><div class="bar"></div><div class="bar s"></div><span class="chip">Driver on the way</span></div>
+          <div class="scr"><small>Booking</small><b>Book a package</b><div class="row"><div class="sq on"></div><div class="sq"></div></div><div class="bar"></div><div class="bar s"></div></div>
+          <div class="scr"><small>Tracking</small><b>KC-2026-000123</b><div class="map"></div><div class="bar r"></div></div>
+          <div class="scr"><small>Admin</small><b>Bookings</b><div class="row"><div class="sq"></div><div class="sq"></div><div class="sq on"></div></div><div class="bar"></div><div class="bar"></div></div>
+          <div class="scr"><small>Driver</small><b>Requests</b><div class="bar"></div><div class="sq on" style="flex:none;width:100%"></div></div>
+        </div>
+        <p class="cap">Screen previews, recreated to show layout and palette.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <p class="label">What I do</p>
+    <div class="skills">
+      <div class="skill"><h3>UI/UX design</h3><p>Layouts, colour systems and flows for booking, shopping and operations screens.</p></div>
+      <div class="skill"><h3>Front-end development</h3><p>React.js and TypeScript for apps, plain HTML, CSS and JavaScript when the job is small.</p></div>
+      <div class="skill"><h3>Bilingual interfaces</h3><p>Arabic right-to-left and English left-to-right in one codebase, responsive from phone to desktop.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <div><p class="label">Contact</p><h2>Let's talk about the role.</h2></div>
+      <ul class="links">
+        <li><span>Email</span><em>Add your email</em></li>
+        <li><span>LinkedIn</span><em>Add your profile link</em></li>
+        <li><span>GitHub</span><em>Add your profile link</em></li>
+        <li><span>Location</span>Cairo, Egypt</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer><span>Muhammed Sherif</span><span>UI/UX and front-end</span></footer>
+</div>
+
+</body></html>
